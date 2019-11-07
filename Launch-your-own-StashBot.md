@@ -6,8 +6,6 @@
 
 2. **Install .NET Core**
 
-   Version requires 2.1 or higher.
-
    You can download .NET Core from the [official website](https://dotnet.microsoft.com/download).
 
 3. **Get the last release of StashBot**
