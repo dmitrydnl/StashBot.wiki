@@ -4,7 +4,7 @@
 
    Copy the Telegram bot's access token.
 
-2. **Install .NET Core**
+2. **Install .NET Core 3.0**
 
    You can download .NET Core from the [official website](https://dotnet.microsoft.com/download).
 
